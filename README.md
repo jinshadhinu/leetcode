@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/jinshadhinu/leetcode/tree/main/0176-second-highest-salary/) | Medium |
 | [0178-rank-scores](https://github.com/jinshadhinu/leetcode/tree/main/0178-rank-scores/) | Medium |
 | [0180-consecutive-numbers](https://github.com/jinshadhinu/leetcode/tree/main/0180-consecutive-numbers/) | Medium |
+| [0185-department-top-three-salaries](https://github.com/jinshadhinu/leetcode/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0197-rising-temperature](https://github.com/jinshadhinu/leetcode/tree/main/0197-rising-temperature/) | Easy |
 | [0550-game-play-analysis-iv](https://github.com/jinshadhinu/leetcode/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/jinshadhinu/leetcode/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
