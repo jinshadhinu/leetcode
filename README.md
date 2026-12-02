@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1667-fix-names-in-a-table](https://github.com/jinshadhinu/leetcode/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1683-invalid-tweets](https://github.com/jinshadhinu/leetcode/tree/main/1683-invalid-tweets/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/jinshadhinu/leetcode/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
+| [1907-count-salary-categories](https://github.com/jinshadhinu/leetcode/tree/main/1907-count-salary-categories/) | Medium |
 | [1934-confirmation-rate](https://github.com/jinshadhinu/leetcode/tree/main/1934-confirmation-rate/) | Medium |
 | [1978-employees-whose-manager-left-the-company](https://github.com/jinshadhinu/leetcode/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/jinshadhinu/leetcode/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
