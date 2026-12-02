@@ -1,0 +1,12 @@
+-- Write your PostgreSQL query statement below
+(select distinct on (product_id) product_id,new_price as price
+from Products
+where change_date<= '2019-08-16'
+order by product_id,change_date desc
+)
+union all
+(select product_id,10 as price 
+from Products
+group by product_id
+having min(change_date) > '2019-08-16')
+;
