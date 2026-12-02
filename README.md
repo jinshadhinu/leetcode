@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0585-investments-in-2016](https://github.com/jinshadhinu/leetcode/tree/main/0585-investments-in-2016/) | Medium |
 | [0595-big-countries](https://github.com/jinshadhinu/leetcode/tree/main/0595-big-countries/) | Easy |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/jinshadhinu/leetcode/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
+| [0610-triangle-judgement](https://github.com/jinshadhinu/leetcode/tree/main/0610-triangle-judgement/) | Easy |
 | [0620-not-boring-movies](https://github.com/jinshadhinu/leetcode/tree/main/0620-not-boring-movies/) | Easy |
 | [0626-exchange-seats](https://github.com/jinshadhinu/leetcode/tree/main/0626-exchange-seats/) | Medium |
 | [1045-customers-who-bought-all-products](https://github.com/jinshadhinu/leetcode/tree/main/1045-customers-who-bought-all-products/) | Medium |
