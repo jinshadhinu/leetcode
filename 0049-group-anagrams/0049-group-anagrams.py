@@ -7,7 +7,7 @@ class Solution(object):
         groups={}
 
         for word in strs:
-            key="".join((sorted(word)))
+            key="".join(sorted(word))
             if key not in groups:
                 groups[key]=[]
 
