@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/jinshadhinu/leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/jinshadhinu/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0412-fizz-buzz](https://github.com/jinshadhinu/leetcode/tree/main/0412-fizz-buzz/) | Easy |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/jinshadhinu/leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/jinshadhinu/leetcode/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2235-add-two-integers](https://github.com/jinshadhinu/leetcode/tree/main/2235-add-two-integers/) | Easy |
 ## String
