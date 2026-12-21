@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/jinshadhinu/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/jinshadhinu/leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/jinshadhinu/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1636-sort-array-by-increasing-frequency](https://github.com/jinshadhinu/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/jinshadhinu/leetcode/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1929-concatenation-of-array](https://github.com/jinshadhinu/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 ## Hash Table
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/jinshadhinu/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/jinshadhinu/leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/jinshadhinu/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [1636-sort-array-by-increasing-frequency](https://github.com/jinshadhinu/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/jinshadhinu/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/jinshadhinu/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/jinshadhinu/leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [1636-sort-array-by-increasing-frequency](https://github.com/jinshadhinu/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
